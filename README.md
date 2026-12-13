@@ -30,7 +30,7 @@ In the Clustering (Chapter 17) folder, the purpose of this activity is to use Py
 
 In the CartPole Reinforcement Learning (Chapter 18) folder, the purpose of this activity is to use Python, Gymnasium, and Q-learning to train an agent to balance a pole by selecting actions and receiving rewards. We first tested random actions and then trained the agent for 5,000 episodes to compare performance. The random agent achieved an average reward of 28.30, while the trained agent achieved 381.00. This demonstrates how reinforcement learning can improve decision-making through experience, similar to how an agent can learn to make adjustments during a chemical titration.
 
-
+In ImageClassifier (Chapter 19), the purpose of this activity is to use Python and the pre-trained VGG16 convolutional neural network (CNN) to identify and classify images. This includes processing images, displaying the top five predictions with their confidence scores, and applying a 70% confidence threshold. This helps us understand how neural networks recognize patterns and how similar techniques can be applied in chemistry to identify unknown compounds and analyze scientific data.
 
 ## Repository Structure and File Descriptions
 
