@@ -1,0 +1,6 @@
+Rank,Candidate,EPA DTXSID,CASRN,QSAR_READY_SMILES,Previously tested in agonist assay,Exact QSAR structure overlap,Original assay structure overlap,Eligible,agonist_hitc_mean,Experimental HITC threshold,Agonist viability,RF prediction score,RF decision threshold,Predicted activity,Recommended for testing,Recommendation category
+1,O-Desmethylvenlafaxine,DTXSID40869118,93413-62-8,CN(C)CC(C1=CC=C(O)C=C1)C1(O)CCCCC1,False,False,False,True,,0.9,Unavailable,0.14666666666666667,0.46,Inactive,Yes,Exploratory candidate below threshold
+2,ADONA (free acid),DTXSID40881350,919005-14-4,OC(=O)C(F)(F)C(F)OC(F)(F)C(F)(F)C(F)(F)OC(F)(F)F,False,False,False,True,,0.9,Unavailable,0.1,0.46,Inactive,Yes,Exploratory candidate below threshold
+3,PFMBA,DTXSID60500450,863090-89-5,OC(=O)C(F)(F)C(F)(F)C(F)(F)OC(F)(F)F,False,False,False,True,,0.9,Unavailable,0.09333333333333334,0.46,Inactive,Yes,Exploratory candidate below threshold
+4,6PPD-quinone,DTXSID301034849,2754428-18-5,CC(C)CC(C)N=C1CC(=O)C(CC1=O)=NC1=CC=CC=C1,False,False,False,True,,0.9,Unavailable,0.09333333333333334,0.46,Inactive,Yes,Exploratory candidate below threshold
+5,N-Desmethylcitalopram,DTXSID90881082,62498-67-3,CNCCCC1(OCC2=CC(=CC=C12)C#N)C1=CC=C(F)C=C1,False,False,False,True,,0.9,Unavailable,0.08666666666666667,0.46,Inactive,Yes,Exploratory candidate below threshold

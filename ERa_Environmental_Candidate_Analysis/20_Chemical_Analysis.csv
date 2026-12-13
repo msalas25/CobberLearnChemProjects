@@ -1,0 +1,21 @@
+Rank,Candidate,EPA DTXSID,CASRN,QSAR_READY_SMILES,Previously tested in agonist assay,Exact QSAR structure overlap,Original assay structure overlap,Eligible,agonist_hitc_mean,Experimental HITC threshold,Agonist viability,RF prediction score,RF decision threshold,Predicted activity,Recommended for testing,Recommendation category
+1,O-Desmethylvenlafaxine,DTXSID40869118,93413-62-8,CN(C)CC(C1=CC=C(O)C=C1)C1(O)CCCCC1,False,False,False,True,,0.9,Unavailable,0.14666666666666667,0.46,Inactive,Yes,Exploratory candidate below threshold
+2,ADONA (free acid),DTXSID40881350,919005-14-4,OC(=O)C(F)(F)C(F)OC(F)(F)C(F)(F)C(F)(F)OC(F)(F)F,False,False,False,True,,0.9,Unavailable,0.1,0.46,Inactive,Yes,Exploratory candidate below threshold
+3,PFMBA,DTXSID60500450,863090-89-5,OC(=O)C(F)(F)C(F)(F)C(F)(F)OC(F)(F)F,False,False,False,True,,0.9,Unavailable,0.09333333333333334,0.46,Inactive,Yes,Exploratory candidate below threshold
+4,6PPD-quinone,DTXSID301034849,2754428-18-5,CC(C)CC(C)N=C1CC(=O)C(CC1=O)=NC1=CC=CC=C1,False,False,False,True,,0.9,Unavailable,0.09333333333333334,0.46,Inactive,Yes,Exploratory candidate below threshold
+5,N-Desmethylcitalopram,DTXSID90881082,62498-67-3,CNCCCC1(OCC2=CC(=CC=C12)C#N)C1=CC=C(F)C=C1,False,False,False,True,,0.9,Unavailable,0.08666666666666667,0.46,Inactive,Yes,Exploratory candidate below threshold
+6,Alachlor ESA,DTXSID6037485,142363-53-9,CCC1=CC=CC(CC)=C1N(COC)C(=O)CS(O)(=O)=O,False,False,False,True,,0.9,Unavailable,0.07333333333333333,0.46,Inactive,No,Not selected
+7,11Cl-PF3OUdS,DTXSID40892507,763051-92-9,OS(=O)(=O)C(F)(F)C(F)(F)OC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)Cl,False,False,False,True,,0.9,Unavailable,0.06666666666666667,0.46,Inactive,No,Not selected
+8,9Cl-PF3ONS,DTXSID80892506,756426-58-1,OS(=O)(=O)C(F)(F)C(F)(F)OC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)Cl,False,False,False,True,,0.9,Unavailable,0.06666666666666667,0.46,Inactive,No,Not selected
+9,HFPO-DA,DTXSID70880215,13252-13-6,OC(=O)C(F)(OC(F)(F)C(F)(F)C(F)(F)F)C(F)(F)F,False,False,False,True,,0.9,Unavailable,0.06,0.46,Inactive,No,Not selected
+10,Metolachlor OA,DTXSID6037568,152019-73-3,CCC1=CC=CC(C)=C1N(C(C)COC)C(=O)C(O)=O,False,False,False,True,,0.9,Unavailable,0.05333333333333334,0.46,Inactive,No,Not selected
+11,10-Hydroxycarbazepine (licarbazepine),DTXSID50865484,29331-92-8,NC(=O)N1C2=CC=CC=C2CC(O)C2=CC=CC=C12,False,False,False,True,,0.9,Unavailable,0.05333333333333334,0.46,Inactive,No,Not selected
+12,Alachlor OA,DTXSID1037486,171262-17-2,CCC1=CC=CC(CC)=C1N(COC)C(=O)C(O)=O,False,False,False,True,,0.9,Unavailable,0.04666666666666667,0.46,Inactive,No,Not selected
+13,PFMPA,DTXSID70191136,377-73-1,OC(=O)C(F)(F)C(F)(F)OC(F)(F)F,False,False,False,True,,0.9,Unavailable,0.04666666666666667,0.46,Inactive,No,Not selected
+14,Acetochlor ESA,DTXSID6037483,187022-11-3,CCOCN(C(=O)CS(O)(=O)=O)C1=C(CC)C=CC=C1C,False,False,False,True,,0.9,Unavailable,0.04,0.46,Inactive,No,Not selected
+15,8:2 FTS,DTXSID00192353,39108-34-4,OS(=O)(=O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,False,False,False,True,,0.9,Unavailable,0.02666666666666667,0.46,Inactive,No,Not selected
+16,Acetochlor OA,DTXSID1037484,194992-44-4,CCOCN(C(=O)C(O)=O)C1=C(CC)C=CC=C1C,False,False,False,True,,0.9,Unavailable,0.02666666666666667,0.46,Inactive,No,Not selected
+17,Metolachlor ESA,DTXSID1037567,171118-09-5,CCC1=CC=CC(C)=C1N(C(C)COC)C(=O)CS(O)(=O)=O,False,False,False,True,,0.9,Unavailable,0.02666666666666667,0.46,Inactive,No,Not selected
+18,6:2 FTS,DTXSID6067331,27619-97-2,OS(=O)(=O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,False,False,False,True,,0.9,Unavailable,0.02,0.46,Inactive,No,Not selected
+19,"Carbamazepine 10,11-diol",DTXSID30891504,35079-97-1,NC(=O)N1C2=CC=CC=C2C(O)C(O)C2=C1C=CC=C2,False,False,False,True,,0.9,Unavailable,0.013333333333333334,0.46,Inactive,No,Not selected
+20,4:2 FTS,DTXSID30891564,757124-72-4,OS(=O)(=O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,False,False,False,True,,0.9,Unavailable,0.013333333333333334,0.46,Inactive,No,Not selected
